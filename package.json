@@ -1,0 +1,12 @@
+{
+  "name": "aitech",
+  "private": true,
+  "packageManager": "npm@10",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @aitech/dashboard",
+    "build": "npm run build --workspaces"
+  }
+}
