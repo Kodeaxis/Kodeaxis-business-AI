@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.wrangler/
+
+.env.*
+!.env.example
+*.zip
